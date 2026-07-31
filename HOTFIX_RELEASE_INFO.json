@@ -1,0 +1,22 @@
+{
+  "project": "people_counter_roi_v2",
+  "hotfix_version": "2.2.1",
+  "base_version": "2.2.0",
+  "issue": "OpenCV image read/write failure on Windows paths containing Korean or other non-ASCII characters",
+  "root_cause": "cv2.imread/cv2.imwrite path handling on Windows",
+  "solution": "Use cv2.imdecode/cv2.imencode for image bytes and Python pathlib for filesystem access",
+  "affected_workflows": [
+    "V2.2 sample-frame extraction",
+    "candidate preview generation",
+    "manual annotation image loading",
+    "evaluation failure overlays",
+    "ROI preview saving",
+    "comparison keyframe saving"
+  ],
+  "validation": {
+    "compileall": "passed",
+    "pytest": "31 passed",
+    "actual_video_unicode_path_extraction": "passed",
+    "unicode_path_contact_sheet": "passed"
+  }
+}

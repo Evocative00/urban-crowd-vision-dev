@@ -1,0 +1,16 @@
+﻿frame_index,timestamp_sec,detection_index,class_id,confidence,x1,y1,x2,y2,box_width,box_height,box_area_px2,anchor_x,anchor_y,assignment_status,assigned_roi_id,assigned_roi_name
+0,0.0,0,0,0.91,20,30,60,120,40,90,3600,40.0,120.0,inside_roi,left,Left
+0,0.0,1,0,0.86,220,25,260,115,40,90,3600,240.0,115.0,inside_roi,right,Right
+0,0.0,2,0,0.74,145,40,175,150,30,110,3300,160.0,150.0,outside_roi,,
+2,0.2,0,0,0.91,21,30,61,120,40,90,3600,41.0,120.0,inside_roi,left,Left
+2,0.2,1,0,0.86,219,25,259,115,40,90,3600,239.0,115.0,inside_roi,right,Right
+4,0.4,0,0,0.91,22,30,62,120,40,90,3600,42.0,120.0,inside_roi,left,Left
+4,0.4,1,0,0.86,218,25,258,115,40,90,3600,238.0,115.0,inside_roi,right,Right
+4,0.4,2,0,0.74,145,40,175,150,30,110,3300,160.0,150.0,outside_roi,,
+6,0.6,0,0,0.91,23,30,63,120,40,90,3600,43.0,120.0,inside_roi,left,Left
+6,0.6,1,0,0.86,217,25,257,115,40,90,3600,237.0,115.0,inside_roi,right,Right
+8,0.8,0,0,0.91,24,30,64,120,40,90,3600,44.0,120.0,inside_roi,left,Left
+8,0.8,1,0,0.86,216,25,256,115,40,90,3600,236.0,115.0,inside_roi,right,Right
+8,0.8,2,0,0.74,145,40,175,150,30,110,3300,160.0,150.0,outside_roi,,
+10,1.0,0,0,0.91,25,30,65,120,40,90,3600,45.0,120.0,inside_roi,left,Left
+10,1.0,1,0,0.86,215,25,255,115,40,90,3600,235.0,115.0,inside_roi,right,Right

@@ -1,0 +1,53 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local credentials
+.env
+.env.*
+*.pem
+*.key
+service_account*.json
+credentials*.json
+
+# Model weights and exported engines
+models/*.pt
+models/*.onnx
+models/*.engine
+models/*.torchscript
+
+# Raw videos, annotations, site data
+/data/raw_videos/*
+!/data/raw_videos/.gitkeep
+/data/v2_2_eval/*
+!/data/v2_2_eval/.gitkeep
+/data/sites/*
+
+# Generated outputs
+/outputs/*
+!/outputs/*/
+!/outputs/**/.gitkeep
+
+# Backups and release packages
+*_backup*/
+backups/
+*.zip
+*.7z
+*.rar
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office temporary files
+~$*.docx
+~$*.xlsx

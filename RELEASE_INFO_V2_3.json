@@ -1,0 +1,14 @@
+{
+  "version": "2.3.0",
+  "release_name": "Field trial and per-site profile tools",
+  "mixkit_baseline": {
+    "model": "YOLO11s",
+    "imgsz": 1280,
+    "confidence": 0.15,
+    "status": "frozen for stress/demo and preflight only"
+  },
+  "v2_3_specific_test_count": 14,
+  "reference_full_test_count": 56,
+  "whole_594_frame_role": "one-time stress test and demo only",
+  "next_gate": "site-specific 4K trial video QC and small ground-truth validation"
+}

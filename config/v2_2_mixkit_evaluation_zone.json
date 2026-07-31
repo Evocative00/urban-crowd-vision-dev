@@ -1,0 +1,12 @@
+{
+  "zone_id": "mixkit_lower_y350_preliminary_v1",
+  "enabled": true,
+  "type": "anchor_y_min",
+  "anchor": "bottom_center",
+  "min_y": 350.0,
+  "inclusive": true,
+  "coordinate_space": "source_image_pixels",
+  "scope": "mixkit_preliminary_model_selection_only",
+  "outside_policy": "qualitative_only",
+  "description": "Quantitative scoring is limited to boxes whose bottom-center y is at least 350 pixels. The upper distant crowd remains a qualitative failure-analysis area. This boundary must not be reused for field videos."
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.3-site-profile-1.0",
+  "profile_revision": 1,
+  "created_at_utc": "TEMPLATE",
+  "updated_at_utc": "TEMPLATE",
+  "project_root_hint": "PROJECT_ROOT",
+  "workspace": {
+    "path": "data/sites/site_template",
+    "path_type": "project_relative"
+  },
+  "site": {
+    "id": "site_template",
+    "name": "V2.3 Site Profile Template",
+    "role": "other",
+    "aoi": "Seongsu",
+    "location_description": "Replace with the actual site description.",
+    "notes": ""
+  },
+  "research_scope": {
+    "identity_recognition": false,
+    "face_recognition": false,
+    "external_share_face_blur_required": true,
+    "primary_outputs": [
+      "anonymous_person_count",
+      "roi_count",
+      "time_series",
+      "conditional_spatial_density",
+      "basic_entry_exit_after_tracking_gate"
+    ]
+  },
+  "capture_plan": {
+    "device_model": "iPhone 14 Pro Max 128GB",
+    "target_resolution": {
+      "width": 3840,
+      "height": 2160,
+      "orientation": "landscape"
+    },
+    "target_fps": 30.0,
+    "target_codec": "H.264/AVC",
+    "target_color": "SDR/BT.709",
+    "target_mode": "standard_video",
+    "target_lens": "rear_main_1x",
+    "digital_zoom_allowed": false,
+    "hdr_allowed": false,
+    "mount": "fixed_tripod_or_rigid_mount",
+    "target_duration_sec": {
+      "minimum": 30.0,
+      "maximum": 60.0
+    }
+  },
+  "source_video": {
+    "path": null,
+    "path_type": null,
+    "exists": false,
+    "sha256": null,
+    "size_bytes": null,
+    "copied_into_workspace": false
+  },
+  "analysis_baseline": {
+    "name": "mixkit_crossing_frozen_baseline_v1",
+    "model_path": "models/yolo11s.pt",
+    "model_family": "YOLO11s",
+    "inference_image_size": 1280,
+    "confidence_threshold": 0.15,
+    "origin": "Mixkit 24-frame manual-ground-truth stress evaluation",
+    "scope": "initial_field_preflight_only",
+    "requires_site_specific_revalidation": true,
+    "must_not_be_claimed_as_universal": true
+  },
+  "spatial_plan": {
+    "target_grade": "B",
+    "current_grade": "D",
+    "grade_definition": {
+      "A": "field-measured scale and validated control points",
+      "B": "credible map/orthophoto scale plus video-map control points",
+      "C": "ROI counts or approximate map area only",
+      "D": "video-space counts only"
+    },
+    "roi_config_path": null,
+    "control_points_path": null,
+    "map_scale_path": null
+  },
+  "artifacts": {
+    "latest_video_qc_json": null,
+    "latest_video_qc_report": null,
+    "latest_contact_sheet": null,
+    "latest_person_scale_json": null,
+    "latest_person_scale_preview": null,
+    "roi_config": null,
+    "roi_preview": null,
+    "control_points": null,
+    "control_points_preview": null,
+    "map_scale": null,
+    "map_scale_preview": null
+  },
+  "gates": {
+    "video_qc": "pending",
+    "manual_camera_stability_review": "pending",
+    "person_scale": "pending",
+    "roi": "pending",
+    "control_points": "pending",
+    "map_scale": "pending",
+    "site_specific_detection_validation": "pending",
+    "density_output": "blocked_until_spatial_grade_A_or_B",
+    "tracking": "blocked_until_detection_and_roi_gates_pass"
+  },
+  "status": "initialized"
+}

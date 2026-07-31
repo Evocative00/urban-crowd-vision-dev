@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.3-frozen-baseline-1.0",
+  "baseline_id": "mixkit_crossing_yolo11s_i1280_c015_v1",
+  "status": "frozen",
+  "usage": [
+    "stress_test",
+    "demo",
+    "initial_field_preflight"
+  ],
+  "prohibited_usage": [
+    "universal_field_setting",
+    "final_seongsu_setting_without_revalidation",
+    "high_density_absolute_count_claim"
+  ],
+  "model": {
+    "path": "models/yolo11s.pt",
+    "family": "YOLO11s",
+    "imgsz": 1280,
+    "confidence": 0.15,
+    "person_class_only": true
+  },
+  "evaluation_scope": {
+    "dataset": "Mixkit crossing video",
+    "sample_frames": 24,
+    "quantitative_region": "bbox bottom-center y >= 350 px",
+    "upper_region": "qualitative failure analysis only"
+  },
+  "metrics": {
+    "mae_people_per_frame": 18.42,
+    "wape_percent": 29.64,
+    "precision": 0.917,
+    "recall": 0.685,
+    "f1": 0.784,
+    "false_positives": 92,
+    "false_negatives": 470
+  },
+  "known_failures": [
+    "severe undercounting in very high density scenes",
+    "printed or displayed people can be false positives",
+    "tiny and heavily occluded people are frequently missed"
+  ]
+}

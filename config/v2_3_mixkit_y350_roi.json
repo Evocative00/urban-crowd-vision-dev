@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "width": 1920,
+    "height": 1080,
+    "video_name": "crossing.mp4",
+    "first_frame_index": 0
+  },
+  "anchor_mode": "bottom_center",
+  "allow_overlap": false,
+  "regions": [
+    {
+      "id": "mixkit_scored_area",
+      "name": "Mixkit evaluated area y>=350",
+      "points_px": [
+        [0.0, 350.0],
+        [1919.0, 350.0],
+        [1919.0, 1079.0],
+        [0.0, 1079.0]
+      ],
+      "points_norm": [
+        [0.0, 0.3243744208],
+        [1.0, 0.3243744208],
+        [1.0, 1.0],
+        [0.0, 1.0]
+      ],
+      "color_bgr": [0, 165, 255]
+    }
+  ]
+}

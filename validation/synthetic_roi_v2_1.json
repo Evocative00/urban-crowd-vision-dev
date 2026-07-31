@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "width": 320,
+    "height": 180,
+    "video_name": "_synthetic_input.mp4",
+    "first_frame_index": 0
+  },
+  "anchor_mode": "bottom_center",
+  "allow_overlap": false,
+  "regions": [
+    {
+      "id": "left",
+      "name": "Left",
+      "color_bgr": [
+        0,
+        165,
+        255
+      ],
+      "points_px": [
+        [
+          0,
+          0
+        ],
+        [
+          159,
+          0
+        ],
+        [
+          159,
+          179
+        ],
+        [
+          0,
+          179
+        ]
+      ],
+      "points_norm": [
+        [
+          0,
+          0
+        ],
+        [
+          0.4984326,
+          0
+        ],
+        [
+          0.4984326,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "color_bgr": [
+        255,
+        180,
+        0
+      ],
+      "points_px": [
+        [
+          161,
+          0
+        ],
+        [
+          319,
+          0
+        ],
+        [
+          319,
+          179
+        ],
+        [
+          161,
+          179
+        ]
+      ],
+      "points_norm": [
+        [
+          0.50470219,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0.50470219,
+          1
+        ]
+      ]
+    }
+  ]
+}

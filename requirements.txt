@@ -1,0 +1,9 @@
+# Reproducible top-level environment matched to the successful RTX 3070 V2.0 smoke test.
+# Install CUDA-enabled PyTorch separately; the validated build was torch 2.12.1+cu126.
+ultralytics==8.4.104
+opencv-python==4.13.0.92
+numpy==2.4.4
+pandas==2.3.3
+streamlit==1.60.0
+nvidia-ml-py==13.610.43
+imageio-ffmpeg==0.6.0

@@ -1,0 +1,277 @@
+{
+  "schema_version": "2.2.2",
+  "plan_id": "crossing_v2_2_24f_v2_2_2",
+  "description": "Twenty one-second chronological samples plus four event-focused frames from the 594-frame Mixkit crossing video.",
+  "purpose": "Preliminary C/D model and confidence selection. This set does not replace the final 120 count frames and 40 box frames.",
+  "video_expectations": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "frame_count": 594,
+    "duration_seconds": 19.8
+  },
+  "sampling": {
+    "regular_frame_count": 20,
+    "event_frame_count": 4,
+    "total_frame_count": 24,
+    "regular_interval_seconds": 1.0
+  },
+  "samples": [
+    {
+      "frame_index": 0,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 0.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 30,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 1.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 46,
+      "sample_type": "event",
+      "tags": [
+        "event",
+        "hard_negative",
+        "advertisement_vehicle"
+      ],
+      "reason": "Advertising truck/person-image hard-negative review frame.",
+      "notes": "Explicitly label printed or displayed people as hard_negative."
+    },
+    {
+      "frame_index": 60,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 2.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 90,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 3.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 120,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 4.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 150,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 5.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 180,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 6.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 210,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 7.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 240,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 8.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 270,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 9.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 293,
+      "sample_type": "event",
+      "tags": [
+        "event",
+        "rapid_change",
+        "occlusion"
+      ],
+      "reason": "Rapid count change and occlusion stress frame identified in V2.1 review.",
+      "notes": ""
+    },
+    {
+      "frame_index": 300,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 10.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 330,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 11.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 360,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 12.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 390,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 13.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 420,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 14.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 450,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 15.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 480,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 16.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 510,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 17.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 516,
+      "sample_type": "event",
+      "tags": [
+        "event",
+        "rapid_increase",
+        "crossing"
+      ],
+      "reason": "Late rapid pedestrian increase stress frame identified in V2.1 review.",
+      "notes": ""
+    },
+    {
+      "frame_index": 540,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 18.0 seconds.",
+      "notes": ""
+    },
+    {
+      "frame_index": 560,
+      "sample_type": "event",
+      "tags": [
+        "event",
+        "high_density",
+        "late_crossing"
+      ],
+      "reason": "Late high-density crossing stress frame identified in V2.1 review.",
+      "notes": ""
+    },
+    {
+      "frame_index": 570,
+      "sample_type": "regular_1s",
+      "tags": [
+        "regular",
+        "one_second_interval"
+      ],
+      "reason": "Chronological one-second sample at approximately 19.0 seconds.",
+      "notes": ""
+    }
+  ],
+  "evaluation_zone": {
+    "zone_id": "mixkit_lower_y350_preliminary_v1",
+    "enabled": true,
+    "type": "anchor_y_min",
+    "anchor": "bottom_center",
+    "min_y": 350.0,
+    "inclusive": true,
+    "coordinate_space": "source_image_pixels",
+    "scope": "mixkit_preliminary_model_selection_only",
+    "outside_policy": "qualitative_only",
+    "description": "Quantitative scoring is limited to boxes whose bottom-center y is at least 350 pixels. The upper distant crowd remains a qualitative failure-analysis area. This boundary must not be reused for field videos."
+  }
+}

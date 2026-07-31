@@ -1,0 +1,384 @@
+{
+  "schema_version": "2.1",
+  "status": "success",
+  "started_at_utc": "2026-07-23T05:00:37.825470+00:00",
+  "experiment": {
+    "id": "synthetic_v2_1_validation",
+    "label": "deterministic synthetic integration test"
+  },
+  "input": {
+    "path": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/_synthetic_input.mp4",
+    "name": "_synthetic_input.mp4",
+    "size_bytes": 11511,
+    "sha256": "656b4e7b81edb0b6caf7b3471b16a1b30640a90630f7fd0684ddf1529eb312a4"
+  },
+  "outputs": {
+    "analysis_video": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_analysis_v2_1.mp4",
+    "presentation_h264_video": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_presentation_h264_v2_1.mp4",
+    "frame_csv": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_frame_counts_v2_1.csv",
+    "detections_csv": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_detections_v2_1.csv",
+    "metadata_json": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_run_metadata_v2_1.json",
+    "summary_json": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_run_summary_v2_1.json",
+    "used_roi_config_json": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_used_roi_v2_1.json"
+  },
+  "settings": {
+    "model_name": "unused.pt",
+    "confidence_threshold": 0.35,
+    "inference_image_size": 640,
+    "device": "cpu",
+    "process_every": 2,
+    "smoothing_window_processed_frames": 3,
+    "codec": "mp4v",
+    "draw_boxes": true,
+    "draw_anchors": true,
+    "max_frames": 12,
+    "warmup_iterations": 3,
+    "gpu_monitor_enabled": true,
+    "gpu_monitor_interval_seconds": 0.5,
+    "presentation_h264_requested": true,
+    "h264_crf": 23,
+    "h264_preset": "medium",
+    "h264_required": false,
+    "smoothing_span_seconds": 0.4,
+    "smoothing_nominal_coverage_seconds": 0.6
+  },
+  "count_semantics": {
+    "raw_count": "Instantaneous number of detector outputs on the most recent inference frame.",
+    "smoothed_count": "Median of recent processed-frame raw counts. It is a display-stability aid, not an independently validated ground-truth estimate.",
+    "roi_assignment": "Each detection is assigned once using the bounding-box bottom-center anchor.",
+    "raw_roi_invariant": "sum(ROI raw counts) + outside raw count == global raw count",
+    "stable_additivity": "ROI and outside medians are calculated independently. Their sum can differ from the global median; the discrepancy is recorded but not displayed as an ROI total.",
+    "visual_overlay": "ROI labels and Outside ROI show instantaneous/raw values only. Stable Total is displayed separately."
+  },
+  "runtime": {
+    "python_version": "3.13.5",
+    "platform": "Linux-6.12.13-x86_64-with-glibc2.41",
+    "opencv_version": "4.13.0",
+    "numpy_version": "2.3.5",
+    "pandas_version": "2.2.3",
+    "streamlit_version": null,
+    "ultralytics_version": null,
+    "torch_version": "2.10.0+cpu",
+    "nvidia_ml_py_version": null,
+    "imageio_ffmpeg_version": "0.6.0",
+    "ffmpeg_path": "/usr/bin/ffmpeg",
+    "nvidia_smi_path": null,
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "cuda_version": null,
+    "cudnn_version": null
+  },
+  "video": {
+    "fps": 10.0,
+    "fps_fallback_used": false,
+    "width": 320,
+    "height": 180,
+    "total_frames_reported": 12,
+    "duration_sec_reported": 1.2
+  },
+  "roi": {
+    "enabled": true,
+    "config_path": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_roi_v2_1.json",
+    "config_sha256": "0801fe4dd1657a9096686b9108765285183dac7a0f2e39407da9622b3b1bbfa0",
+    "used_config_output": "/mnt/data/people_counter_roi_v2_1_finalwork/validation/synthetic_used_roi_v2_1.json",
+    "source_resolution": [
+      320,
+      180
+    ],
+    "resolved_resolution": [
+      320,
+      180
+    ],
+    "anchor_mode": "bottom_center",
+    "allow_overlap": false,
+    "regions": [
+      {
+        "id": "left",
+        "name": "Left",
+        "color_bgr": [
+          0,
+          165,
+          255
+        ],
+        "resolved_points_px": [
+          [
+            0,
+            0
+          ],
+          [
+            159,
+            0
+          ],
+          [
+            159,
+            179
+          ],
+          [
+            0,
+            179
+          ]
+        ]
+      },
+      {
+        "id": "right",
+        "name": "Right",
+        "color_bgr": [
+          255,
+          180,
+          0
+        ],
+        "resolved_points_px": [
+          [
+            161,
+            0
+          ],
+          [
+            319,
+            0
+          ],
+          [
+            319,
+            179
+          ],
+          [
+            161,
+            179
+          ]
+        ]
+      }
+    ],
+    "csv_column_mapping": {
+      "left": {
+        "raw": "roi__left__raw_count",
+        "smoothed": "roi__left__smoothed_count"
+      },
+      "right": {
+        "raw": "roi__right__raw_count",
+        "smoothed": "roi__right__smoothed_count"
+      }
+    }
+  },
+  "model": {
+    "backend": "deterministic_fake",
+    "resolved_device": "cpu",
+    "model_load_seconds": 0.0
+  },
+  "warmup": {
+    "status": "skipped_detector_does_not_support_warmup",
+    "requested_iterations": 3,
+    "completed_iterations": 0,
+    "timing_ms": {
+      "samples": 0,
+      "total_ms": 0.0,
+      "mean_ms": null,
+      "min_ms": null,
+      "p50_ms": null,
+      "p90_ms": null,
+      "p95_ms": null,
+      "max_ms": null,
+      "stddev_ms": null,
+      "frames_per_second_from_mean": null
+    }
+  },
+  "completed_at_utc": "2026-07-23T05:00:38.736383+00:00",
+  "presentation_export": {
+    "requested": true,
+    "status": "success",
+    "source_path": "validation/synthetic_analysis_v2_1.mp4",
+    "destination_path": "validation/synthetic_presentation_h264_v2_1.mp4",
+    "ffmpeg_path": "/usr/bin/ffmpeg",
+    "ffmpeg_version": "ffmpeg version 7.1.3-0+deb13u1 Copyright (c) 2000-2025 the FFmpeg developers",
+    "codec": "libx264",
+    "crf": 23,
+    "preset": "medium",
+    "pixel_format": "yuv420p",
+    "faststart": true,
+    "elapsed_seconds": 0.082,
+    "size_bytes": 17521,
+    "error": null
+  },
+  "summary": {
+    "schema_version": "2.1",
+    "experiment_id": "synthetic_v2_1_validation",
+    "run_label": "deterministic synthetic integration test",
+    "input_path": "validation/_synthetic_input.mp4",
+    "output_path": "validation/synthetic_analysis_v2_1.mp4",
+    "presentation_video_path": "validation/synthetic_presentation_h264_v2_1.mp4",
+    "frame_csv_path": "validation/synthetic_frame_counts_v2_1.csv",
+    "detections_csv_path": "validation/synthetic_detections_v2_1.csv",
+    "roi_config_path": "validation/synthetic_roi_v2_1.json",
+    "used_roi_config_path": "validation/synthetic_used_roi_v2_1.json",
+    "fps": 10.0,
+    "width": 320,
+    "height": 180,
+    "total_frames_reported": 12,
+    "total_frames": 12,
+    "written_frames": 12,
+    "processed_frames": 6,
+    "process_every": 2,
+    "smoothing_window_processed_frames": 3,
+    "smoothing_span_seconds": 0.4,
+    "smoothing_nominal_coverage_seconds": 0.6,
+    "count_semantics": {
+      "raw_count": "Instantaneous number of detector outputs on the most recent inference frame.",
+      "smoothed_count": "Median of recent processed-frame raw counts. It is a display-stability aid, not an independently validated ground-truth estimate.",
+      "roi_assignment": "Each detection is assigned once using the bounding-box bottom-center anchor.",
+      "raw_roi_invariant": "sum(ROI raw counts) + outside raw count == global raw count",
+      "stable_additivity": "ROI and outside medians are calculated independently. Their sum can differ from the global median; the discrepancy is recorded but not displayed as an ROI total.",
+      "visual_overlay": "ROI labels and Outside ROI show instantaneous/raw values only. Stable Total is displayed separately."
+    },
+    "counts": {
+      "samples": 6,
+      "average_raw_count": 2.5,
+      "average_smoothed_count": 2.5,
+      "min_raw_count": 2,
+      "max_raw_count": 3,
+      "min_smoothed_count": 2,
+      "max_smoothed_count": 3
+    },
+    "outside_roi_counts": {
+      "samples": 6,
+      "average_raw_count": 0.5,
+      "average_smoothed_count": 0.5,
+      "min_raw_count": 0,
+      "max_raw_count": 1,
+      "min_smoothed_count": 0,
+      "max_smoothed_count": 1
+    },
+    "roi": {
+      "enabled": true,
+      "count": 2,
+      "regions": [
+        {
+          "id": "left",
+          "name": "Left",
+          "samples": 6,
+          "average_raw_count": 1.0,
+          "average_smoothed_count": 1.0,
+          "min_raw_count": 1,
+          "max_raw_count": 1,
+          "min_smoothed_count": 1,
+          "max_smoothed_count": 1
+        },
+        {
+          "id": "right",
+          "name": "Right",
+          "samples": 6,
+          "average_raw_count": 1.0,
+          "average_smoothed_count": 1.0,
+          "min_raw_count": 1,
+          "max_raw_count": 1,
+          "min_smoothed_count": 1,
+          "max_smoothed_count": 1
+        }
+      ]
+    },
+    "stable_additivity_diagnostics": {
+      "all_output_frames": {
+        "samples": 12,
+        "mismatch_frames": 0,
+        "mismatch_rate": 0.0,
+        "mean_absolute_error_people": 0.0,
+        "max_absolute_error_people": 0,
+        "min_signed_error_people": 0,
+        "max_signed_error_people": 0,
+        "signed_error_definition": "sum(ROI stable counts + outside stable count) - global stable count"
+      },
+      "inference_frames": {
+        "samples": 6,
+        "mismatch_frames": 0,
+        "mismatch_rate": 0.0,
+        "mean_absolute_error_people": 0.0,
+        "max_absolute_error_people": 0,
+        "min_signed_error_people": 0,
+        "max_signed_error_people": 0,
+        "signed_error_definition": "sum(ROI stable counts + outside stable count) - global stable count"
+      },
+      "note": "ROI and outside medians are calculated independently. Their sum can differ from the global median; the discrepancy is recorded but not displayed as an ROI total."
+    },
+    "average_raw_count": 2.5,
+    "average_smoothed_count": 2.5,
+    "min_raw_count": 2,
+    "max_raw_count": 3,
+    "min_smoothed_count": 2,
+    "max_smoothed_count": 3,
+    "performance": {
+      "pipeline_elapsed_seconds": 0.911,
+      "analysis_elapsed_seconds": 0.766,
+      "processing_loop_seconds": 0.016,
+      "detector_construction_seconds": 0.0,
+      "model_load_seconds": 0.0,
+      "warmup": {
+        "status": "skipped_detector_does_not_support_warmup",
+        "requested_iterations": 3,
+        "completed_iterations": 0,
+        "timing_ms": {
+          "samples": 0,
+          "total_ms": 0.0,
+          "mean_ms": null,
+          "min_ms": null,
+          "p50_ms": null,
+          "p90_ms": null,
+          "p95_ms": null,
+          "max_ms": null,
+          "stddev_ms": null,
+          "frames_per_second_from_mean": null
+        }
+      },
+      "inference_timing_ms": {
+        "samples": 6,
+        "total_ms": 0.048,
+        "mean_ms": 0.008,
+        "min_ms": 0.005,
+        "p50_ms": 0.006,
+        "p90_ms": 0.013,
+        "p95_ms": 0.016,
+        "max_ms": 0.019,
+        "stddev_ms": 0.005,
+        "frames_per_second_from_mean": 123984.873
+      },
+      "presentation_export_seconds": 0.082,
+      "analysis_end_to_end_fps": 15.659,
+      "processing_loop_fps": 741.149,
+      "pipeline_end_to_end_fps": 13.176,
+      "elapsed_seconds": 0.766,
+      "end_to_end_fps": 15.659,
+      "total_inference_seconds": 0.0,
+      "average_inference_ms": 0.008,
+      "inference_frames_per_second": 123984.873,
+      "cuda_peak_memory_allocated_mb": null,
+      "cuda_peak_memory_mb": null,
+      "gpu_monitor": {
+        "backend": "pynvml (nvidia-ml-py direct NVML)",
+        "available": false,
+        "device_index": null,
+        "sample_count": 0,
+        "reason": "GPU monitor was disabled or the resolved detector device was not CUDA."
+      }
+    },
+    "presentation_export": {
+      "requested": true,
+      "status": "success",
+      "source_path": "validation/synthetic_analysis_v2_1.mp4",
+      "destination_path": "validation/synthetic_presentation_h264_v2_1.mp4",
+      "ffmpeg_path": "/usr/bin/ffmpeg",
+      "ffmpeg_version": "ffmpeg version 7.1.3-0+deb13u1 Copyright (c) 2000-2025 the FFmpeg developers",
+      "codec": "libx264",
+      "crf": 23,
+      "preset": "medium",
+      "pixel_format": "yuv420p",
+      "faststart": true,
+      "elapsed_seconds": 0.082,
+      "size_bytes": 17521,
+      "error": null
+    },
+    "output_sizes_bytes": {
+      "analysis_video": 54193,
+      "presentation_video": 17521,
+      "frame_csv": 886,
+      "detections_csv": 1285,
+      "used_roi_config": 1441
+    },
+    "warnings": []
+  }
+}

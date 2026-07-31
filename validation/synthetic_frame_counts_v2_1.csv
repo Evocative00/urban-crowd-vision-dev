@@ -1,0 +1,13 @@
+﻿frame_index,timestamp_sec,is_inference_frame,count_status,cache_source_frame_index,inference_duration_ms,raw_count,smoothed_count,outside_roi_raw_count,outside_roi_smoothed_count,stable_component_sum,stable_additivity_error,roi__left__raw_count,roi__left__smoothed_count,roi__right__raw_count,roi__right__smoothed_count
+0,0.0,True,INFERENCE,0,0.019,3,3,1,1,3,0,1,1,1,1
+1,0.1,False,CACHED,0,,3,3,1,1,3,0,1,1,1,1
+2,0.2,True,INFERENCE,2,0.006,2,2,0,0,2,0,1,1,1,1
+3,0.3,False,CACHED,2,,2,2,0,0,2,0,1,1,1,1
+4,0.4,True,INFERENCE,4,0.007,3,3,1,1,3,0,1,1,1,1
+5,0.5,False,CACHED,4,,3,3,1,1,3,0,1,1,1,1
+6,0.6,True,INFERENCE,6,0.005,2,2,0,0,2,0,1,1,1,1
+7,0.7,False,CACHED,6,,2,2,0,0,2,0,1,1,1,1
+8,0.8,True,INFERENCE,8,0.007,3,3,1,1,3,0,1,1,1,1
+9,0.9,False,CACHED,8,,3,3,1,1,3,0,1,1,1,1
+10,1.0,True,INFERENCE,10,0.006,2,2,0,0,2,0,1,1,1,1
+11,1.1,False,CACHED,10,,2,2,0,0,2,0,1,1,1,1

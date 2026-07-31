@@ -1,0 +1,65 @@
+{
+  "project": "Urban pedestrian detection, ROI counting, and ground-truth evaluation",
+  "version": "2.2.3",
+  "release_date": "2026-07-30",
+  "purpose": "Low-confidence expansion evaluation after completed 24-frame Mixkit annotation",
+  "approved_scope": [
+    "Reuse the completed 24-frame Mixkit ground truth without re-annotation",
+    "Re-infer C YOLO11n/1280 and D YOLO11s/1280 at base confidence 0.10",
+    "Evaluate confidence thresholds 0.10, 0.12, 0.15, 0.18, 0.20, 0.22, and 0.25",
+    "Keep the Mixkit-only bottom-center y >= 350 quantitative zone",
+    "Apply a provisional Precision >= 0.90 selection constraint",
+    "Rank eligible settings by MAE/WAPE, then Recall/F1 and false positives",
+    "Store new predictions only under a unique outputs/v2_2_3_lowconf experiment directory",
+    "Audit source ground-truth, candidates, and previous predictions with before/after SHA-256",
+    "Include predictions, metrics, failure overlays, GPU timing, provisional ranking, and integrity audit in one upload bundle"
+  ],
+  "candidate_models": [
+    {
+      "label": "C",
+      "model": "yolo11n.pt",
+      "imgsz": 1280,
+      "base_confidence": 0.1
+    },
+    {
+      "label": "D",
+      "model": "yolo11s.pt",
+      "imgsz": 1280,
+      "base_confidence": 0.1
+    }
+  ],
+  "evaluation_thresholds": [0.1, 0.12, 0.15, 0.18, 0.2, 0.22, 0.25],
+  "selection_policy": {
+    "precision_floor": 0.9,
+    "primary": ["MAE ascending", "WAPE ascending"],
+    "secondary": ["Recall descending", "F1 descending", "FP ascending"],
+    "automatic_result": "provisional only"
+  },
+  "research_scope_note": "This is a Mixkit-only preliminary model-selection sweep. Field videos must define new camera-specific ROI/evaluation geometry and ground truth. The y>=350 rule is never reused automatically.",
+  "source_dataset_policy": {
+    "read_only": true,
+    "files_audited": [
+      "dataset_manifest.json",
+      "candidates.json",
+      "annotations/ground_truth.json",
+      "annotations/ground_truth_counts.csv",
+      "annotations/ground_truth_boxes.csv",
+      "predictions/C_predictions.json",
+      "predictions/D_predictions.json"
+    ]
+  },
+  "automated_validation": {
+    "compileall": "passed",
+    "pytest": "42 passed",
+    "unicode_path_prediction_write": "passed with synthetic 24-frame dataset",
+    "ground_truth_immutability": "passed",
+    "threshold_base_guard": "passed",
+    "precision_floor_ranking": "passed",
+    "upload_bundle": "passed"
+  },
+  "runtime_validation_status": "Actual base-0.10 C/D inference and metrics must be produced on the user's RTX 3070 environment.",
+  "full_594_frame_status": "Not approved; remains blocked until V2.2.3 bundle review.",
+  "run_command": "run_v2_2_3_lowconf.bat",
+  "upload_after_evaluation": "outputs/v2_2_3_lowconf/<experiment_id>/v2_2_3_lowconf_evaluation_bundle.zip",
+  "validation_report": "VALIDATION_REPORT_V2_2_3.md"
+}

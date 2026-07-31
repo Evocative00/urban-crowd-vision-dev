@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V2.3 Site Profile",
+  "type": "object",
+  "required": ["schema_version", "site", "capture_plan", "source_video", "analysis_baseline", "spatial_plan", "gates"],
+  "properties": {
+    "schema_version": {"const": "2.3-site-profile-1.0"},
+    "site": {
+      "type": "object",
+      "required": ["id", "name", "role"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]{1,63}$"},
+        "name": {"type": "string", "minLength": 1},
+        "role": {"enum": ["quantitative_validation", "seongsu_alley", "stress_test", "other"]}
+      }
+    },
+    "spatial_plan": {
+      "type": "object",
+      "required": ["target_grade", "current_grade"],
+      "properties": {
+        "target_grade": {"enum": ["A", "B", "C", "D"]},
+        "current_grade": {"enum": ["A", "B", "C", "D"]}
+      }
+    }
+  }
+}
